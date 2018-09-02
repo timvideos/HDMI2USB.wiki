@@ -18,23 +18,6 @@ More information about the device can be found in the [wiki @ https://github.com
 
  * [[Expansion Boards]] - Extra boards which can make your HDMI2USB even more awesome!
 
-## Developer Information
-
- * [[Developer Documentation]] - Documentation on how the HDMI2USB device is designed, including the firmware code.
- * [[Development Environment]] - Documentation on the build environment used to create the HDMI2USB.
- * [[Firmware]] - Description of firmware the HDMI2USB needs.
- * [[JTAG Programming]] - Dump of information which could be used to replace the Digilent Adept firmware.
- * [[Resolutions]] - Information on video resolutions.
-
-Do you have a Digilent Atlys Board and want to use it for HDMI2USB development? Go to the following page:
-
-### [[Digilent Atlys Board]]
-
- * [[Digilent Atlys Board: Getting Started]]
- * [[Digilent Atlys Board: Customization]]
- * [[Digilent Atlys Board: Loading Firmware]]
- * [[Digilent Atlys Board: Switches, Buttons and Status LEDs]]
- * [[Digilent Atlys Board: Jumpers and Video Connections]]
 <br>
 <br>
 <br>
