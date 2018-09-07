@@ -82,3 +82,6 @@ Otherwise, here are some links to other known problems and solutions.
 [common-errors](https://github.com/timvideos/HDMI2USB-litex-firmware/blob/master/getting-started.md#common-errors)
 
 [notes about version versions](https://docs.google.com/spreadsheets/d/14BENNLHrGddCI5ZVyB87Tmwt3fnEcA19S776xIYSpVo)
+
+List of revs created by CI
+https://code.timvideos.us/HDMI2USB-firmware-prebuilt/revs.txt
