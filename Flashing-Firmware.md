@@ -54,6 +54,7 @@ Flash the board:
 ```
 hdmi2usb-mode-switch -v --flash-image image-gateware+bios+firmware.v # use tab completion to fill in the filename from the download-prebuilt step above.
 ```
+and then power cycle the board.
 
 ## Atlys
 needs fx2 blob (after power cycling, I think?)
