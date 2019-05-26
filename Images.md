@@ -1,6 +1,6 @@
-[[Opsis]](img/Opsis)
-[[Atlys]img/Atlys]
-
+[Opsis](img/Opsis)
+[Atlys](/img/Atlys)
+[Atlys](../img/Atlys)
 
 JP11 mentioned here:
 https://github.com/timvideos/HDMI2USB-mode-switch/issues/24
