@@ -15,3 +15,7 @@ next too the power barrel connector
 
 JP9 is near the micro usb connector
 ![jp9](img/boards/atlys/jumpers/atlys-jp9.jpg)
+
+JP10 and DONE led
+![jp10 DONE](img/boards/atlys/atlys-jp10-done.jpg)
+
