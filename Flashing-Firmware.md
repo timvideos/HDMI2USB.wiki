@@ -80,7 +80,7 @@ fxload -t fx2lp -D /dev/bus/usb/001/006 -I /lib/firmware/hdmi2usb.hex
 ```
 Otherwise, here are some links to other known problems and solutions.
 
-[common-errors](https://github.com/timvideos/HDMI2USB-litex-firmware/blob/master/getting-started.md#common-errors)
+[common-errors](https://github.com/timvideos/litex-buildenv/wiki/Common-Errors)
 
 [notes about version versions](https://docs.google.com/spreadsheets/d/14BENNLHrGddCI5ZVyB87Tmwt3fnEcA19S776xIYSpVo)
 
