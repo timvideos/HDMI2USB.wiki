@@ -20,7 +20,6 @@ Install hdmi2usb-mode-switch and its dependencies.
 sudo apt -t stretch-backports install hdmi2usb-mode-switch
 ```
 #### Ubuntu Xenial
-
 ```
 sudo apt --assume-yes install software-properties-common
 sudo add-apt-repository --yes --update ppa:timvideos/fpga-support
@@ -40,19 +39,13 @@ blacklist xr_usb_serial_common
 # All platforms and OSs:
 Get the stable version:
 ```
-wget https://raw.githubusercontent.com/timvideos/HDMI2USB-mode-switch/master/bin/download-prebuilt-firmware.py
-python3 download-prebuilt-firmware.py --platform opsis --tag stable  
-```
+wget https://raw.githubusercontent.com/CarlFK/HDMI2USB-mode-switch/master/bin/download-prebuilt-firmware.py
+python3 download-prebuilt-firmware.py --platform opsis --tag stable --output opsis.hdmi2usb.lm32.bin
 
-or whatever version you want (default is cutting edge 'unstable')
 ```
-python3 download-prebuilt-firmware.py --platform opsis  # This gives you a lis of compatible firmware versions
-python3 download-prebuilt-firmware.py --platform opsis --rev $firmware_version 
-```
-
 Flash the board:
 ```
-hdmi2usb-mode-switch -v --flash-image image-gateware+bios+firmware.v # use tab completion to fill in the filename from the download-prebuilt step above.
+hdmi2usb-mode-switch -v --flash-image opsis.hdmi2usb.lm32.bin
 ```
 and then power cycle the board.
 
