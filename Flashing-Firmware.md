@@ -5,7 +5,7 @@ Currently this is only supported under Linux.
 Below is a mix of the following, you will need to ignore the irrelevant parts.
 * hardware: Opsis/Atlys
 * distro: Debian/Ubuntu
-* firmware version: Stable/testing/custom
+* firmware version: Stable (ask about testing or custom rev)
 
 Required: 
 * openocd   0.10.0 
@@ -14,7 +14,7 @@ Required:
 
 ## Numato Opsis
 
-Install hdmi2usb-mode-switch and its dependencies.  
+ONE: Install hdmi2usb-mode-switch and its dependencies.  
 #### Debian Stretch
 ```
 sudo apt -t stretch-backports install hdmi2usb-mode-switch
@@ -36,24 +36,24 @@ sudo apt install vizzini-dkms
 
 blacklist xr_usb_serial_common
 ```
-# All platforms and OSs:
-Get the stable version:
+
+TWO: Get the stable version:
 ```
 wget https://raw.githubusercontent.com/CarlFK/HDMI2USB-mode-switch/master/bin/download-prebuilt-firmware.py
 python3 download-prebuilt-firmware.py --platform opsis --tag stable --output opsis.hdmi2usb.lm32.bin
 
 ```
-Flash the board:
+THREE: Flash the board:
 ```
 hdmi2usb-mode-switch -v --flash-image opsis.hdmi2usb.lm32.bin
 ```
 and then power cycle the board.
 
 ## Atlys
-needs fx2 blob (after power cycling, I think?)
+needs fx2 blob
 ```
 wget https://raw.githubusercontent.com/timvideos/HDMI2USB-firmware-prebuilt/master/archive/master/v0.0.2-81-gd0d3aea/atlys/hdmi2usb/hdmi2usb.hex
-hdmi2usb-mode-switch -v --load-fx2-firmware hdmi2usb.hex
+hdmi2usb-mode-switch -v --by-type atlys --load-fx2-firmware hdmi2usb.hex
 ```
 
 ## Solutions to common problems
