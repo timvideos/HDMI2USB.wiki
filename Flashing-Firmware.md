@@ -39,7 +39,7 @@ blacklist xr_usb_serial_common
 
 TWO: Get the stable version:
 ```
-wget https://raw.githubusercontent.com/CarlFK/HDMI2USB-mode-switch/master/bin/download-prebuilt-firmware.py
+wget https://raw.githubusercontent.com/timvideos/HDMI2USB-mode-switch/master/bin/download-prebuilt-firmware.py
 python3 download-prebuilt-firmware.py --platform opsis --tag stable --output opsis.hdmi2usb.lm32.bin
 
 ```
