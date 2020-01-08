@@ -15,9 +15,9 @@ Required:
 ## Numato Opsis
 
 ONE: Install hdmi2usb-mode-switch and its dependencies.  
-#### Debian Stretch
+#### Debian Buster
 ```
-sudo apt -t stretch-backports install hdmi2usb-mode-switch
+sudo apt install hdmi2usb-mode-switch
 ```
 #### Ubuntu Xenial
 ```
