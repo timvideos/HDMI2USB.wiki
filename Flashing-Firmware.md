@@ -12,9 +12,10 @@ Required:
 * fxload
 * hdmi2usb-mode-switch
 
+# 1. Setup: Install hdmi2usb-mode-switch and its dependencies.  
+
 ## Numato Opsis
 
-ONE: Install hdmi2usb-mode-switch and its dependencies.  
 #### Debian Buster
 ```
 sudo apt install hdmi2usb-mode-switch
@@ -37,17 +38,24 @@ sudo apt install vizzini-dkms
 blacklist xr_usb_serial_common
 ```
 
-TWO: Get the stable version:
+# 2. Get the stable version:
 ```
 wget https://raw.githubusercontent.com/timvideos/HDMI2USB-mode-switch/master/bin/download-prebuilt-firmware.py
 python3 download-prebuilt-firmware.py --platform opsis --tag stable --output opsis.hdmi2usb.lm32.bin
-
 ```
-THREE: Flash the board:
+
+
+# 3. Flash the board:
+
 ```
 hdmi2usb-mode-switch -v --flash-image opsis.hdmi2usb.lm32.bin
 ```
-and then power cycle the board.
+
+# 4.  After flashing
+
+Power cycle the board, so it boots the new firmware.
+
+# Notes
 
 ## Atlys
 needs fx2 blob
